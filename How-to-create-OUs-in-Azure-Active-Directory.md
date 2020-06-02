@@ -37,4 +37,4 @@ https://docs.microsoft.com/en-us/azure/active-directory-domain-services/create-o
 
 After creating the top level OU, you can change the "Create in" by selecting OUs already created, so as to create hierarchical OUs.
 
-
+Not sure if it's because I missed something, when I used the Active Directory Users and Computers tool to change the permissions on the OUs, the tool doesn't show all the users under the domain. If it really can't retrieve the users then the tool is probably not be so useful.
