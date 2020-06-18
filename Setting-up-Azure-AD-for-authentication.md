@@ -11,6 +11,6 @@
 
    f. Click "review+create", then create
 
-   g. It takes a long while to have the DS created, around 40 minutes in my case. And after you're notified the resource is ready, you still need to wait till the "being deployed" message disappears from the overview page. And by then it's really ready. The whole process can take about an hour.
+   g. It takes a long while to have the DS created, around 40 minutes in my case. And after you're notified the resource is ready, you still need to wait till the "deployment is underway" message disappears from the overview page. And by then it's really ready. The whole process can take about an hour.
 
 
