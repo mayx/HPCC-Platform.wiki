@@ -65,7 +65,7 @@ microk8s doesn't support LoadBalancer for a single node, so it's better to alway
 
 This won't cause any issue unless you want to access esp or roxie from another box.
 
-You don't really have to make the change. If you don't, the external ip will show as "Pending", doesn't look pretty but it doesn't actually hurt anything.
+Note: You don't really have to make the change. If you don't, the external ip will show as "Pending", which doesn't look pretty but it doesn't actually hurt anything.
 
 ### 6. Install the helm chart:
 
