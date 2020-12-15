@@ -187,5 +187,5 @@ mycluster	1       	Thu Sep  3 16:48:16 2020	DEPLOYED	hpcc-0.1.0	0.1.0      	defa
 
 Delete the deployment by name "myclsuter":
 ```
-h delete mycluster
+h delete --purge mycluster
 ```
