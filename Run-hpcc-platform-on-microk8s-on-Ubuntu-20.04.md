@@ -172,3 +172,20 @@ In your values.yaml file, you can enable privileged mode by adding the line to t
 ```
 
 With this, you can connect to the containers and run gdb and attach to the processes to debug issues.
+
+### 12. Uninstall/delete deployment
+
+First list the releases that are running:
+```
+h list
+```
+The output is something like this:
+```
+NAME     	REVISION	UPDATED                 	STATUS  	CHART     	APP VERSION	NAMESPACE
+mycluster	1       	Thu Sep  3 16:48:16 2020	DEPLOYED	hpcc-0.1.0	0.1.0      	default  
+```
+
+Delete the deployment by name "myclsuter":
+```
+h delete mycluster
+```
